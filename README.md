@@ -31,7 +31,7 @@ cli-task-management-system/
 ├── task-manager/
 │   ├── app.js
 │   ├── taskService.js
-│   ├── filehandelr.js
+│   ├── fileHandler.js
 │   ├── utils.js
 │   └── tasks.json
 ├── TODO.md
@@ -40,7 +40,7 @@ cli-task-management-system/
 
 - `app.js` — entry point / CLI menu
 - `taskService.js` — task operations (add, view, search, update, delete)
-- `filehandelr.js` — reading and writing the JSON data file
+- `fileHandler.js` — reading and writing the JSON data file
 - `utils.js` — helper functions
 - `tasks.json` — stored task data
 - `TODO.md` — project requirements / task list
