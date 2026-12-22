@@ -18,7 +18,7 @@ const {
   isDuplicate
 } = require("./utils");
 
-const { addtasks } = require("./filehandelr");
+const { addtasks } = require("./fileHandler");
 
 
 // =========================
